@@ -22,7 +22,7 @@
     However, the ropes do not burn at a uniform rate one half might burn in 5 minutes, and the other half 
         might take 55 minutes. 
     How can you measure an exact period of 45 minutes?
-    NOTE you cannot cut or divide the rope.
+    NOTE :- you cannot cut or divide the rope.
 
 6)  There are 3 mislabelled jars, with apple and oranges in the first and second jar respectively. The third 
         jar contains a mixture of apples and oranges. You can pick as many fruits as required to precisely 
